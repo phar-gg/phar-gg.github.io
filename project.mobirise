@@ -1,0 +1,153 @@
+{
+  "settings": {
+    "name": "phar gg",
+    "currentPage": "index.html",
+    "theme": {
+      "name": "startm5",
+      "title": "StartM5",
+      "titlePreset": "StartM5",
+      "styling": {
+        "primaryColor": "#9fe870",
+        "secondaryColor": "#ffd7ef",
+        "successColor": "#3a341c",
+        "infoColor": "#320707",
+        "warningColor": "#a0e2e1",
+        "dangerColor": "#ffea64",
+        "mainFont": "Inter Tight",
+        "display1Font": "Inter Tight",
+        "display1Size": 5,
+        "display2Font": "Inter Tight",
+        "display2Size": 4,
+        "display5Font": "Inter Tight",
+        "display5Size": 2,
+        "display7Font": "Inter Tight",
+        "display7Size": 1.4,
+        "display4Font": "Inter Tight",
+        "display4Size": 1.4,
+        "isRoundedImages": true,
+        "isRoundedButtons": true,
+        "isLargeButtons": true,
+        "isGhostButtonBorder": true,
+        "underlinedLinks": false,
+        "isAnimatedOnScroll": false,
+        "isScrollToTopButton": false
+      },
+      "additionalSetColors": [
+        "#111113",
+        "#d63434"
+      ]
+    },
+    "path": "@PROJECT_PATH@",
+    "versionFirst": "5.9.13",
+    "siteFonts": [],
+    "favicon": "@PROJECT_PATH@/assets/images/phar-gg.ico",
+    "robotsSwitcher": true,
+    "robotsText": "User-agent: *\nDisallow: /cgi-bin\nsitemap: https://phar-gg.github.io/sitemap.xml",
+    "sitemapSwitcher": true,
+    "siteUrl": "https://phar-gg.github.io/",
+    "sitemapSwitcherAuto": "on",
+    "mbrsiteDomain": "ejal4d9jgb",
+    "imageResize": false,
+    "usedWebp": false,
+    "cookiesAlert": false,
+    "gdpr": false,
+    "uniqCompNum": 2,
+    "versionPublish": "5.9.13"
+  },
+  "pages": {
+    "index.html": {
+      "settings": {
+        "main": true,
+        "title": "Phar.gg | Pharaoh Exchange | Home",
+        "meta_descr": "Trade - Pharaoh Exchange. logo. Trade · Dashboard · Liquidity · Migration. Earn. Stats. PHAR. $0.025. Phar.gg. Connect. logo. Connect. Slippage 0.5%.",
+        "header_custom": "",
+        "footer_custom": "",
+        "html_before": ""
+      },
+      "components": [
+        {
+          "alias": false,
+          "_styles": {
+            "background-color": "@bgColor",
+            "padding-top": "(@paddingTop * 15px)",
+            "padding-bottom": "(@paddingBottom * 15px)",
+            "img": {
+              "object-fit": "contain",
+              "border-radius": "0 !important"
+            }
+          },
+          "_name": "image04",
+          "_sourceTheme": "startm5",
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"image03\" group=\"Image & Video\">\n    <mbr-parameters>\n        <header>Size</header>\n        <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"10\" value=\"0\" step=\"1\">\n        <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"10\" value=\"0\" step=\"1\">\n        <header>Show/Hide</header>\n        <input type=\"checkbox\" title=\"Caption\" name=\"showText\">\n        <header>Background</header>\n        <input type=\"color\" title=\"Color\" name=\"bgColor\" value=\"#ffffff\">\n    </mbr-parameters>\n\n    <div class=\"image-block m-auto\">\n        <img src=\"@PROJECT_PATH@/assets/images/phar-gg.png\" alt=\"Phar GG\">\n        <div mbr-if=\"showText\">\n            <p class=\"mbr-text mt-4 pb-4 align-center mbr-fonts-style\" mbr-theme-style=\"display-7\" data-app-selector=\".mbr-text\">\n                Unlock your true path!\n            </p>\n        </div>\n    </div>\n</section>",
+          "_anchor": "image04-0",
+          "_isUserblock": true,
+          "_cid": "v4oB3Mm6uf",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": false,
+          "_params": {}
+        },
+        {
+          "alias": false,
+          "_styles": {
+            "& when not (@fullScreen)": {
+              "padding-top": "(@paddingTop * 1rem)",
+              "padding-bottom": "(@paddingBottom * 1rem)"
+            },
+            "& when (@bg-type = \"color\")": {
+              "background-color": "@bg-value"
+            },
+            "& when (@bg-type = \"image\")": {
+              "background-image": "url(@bg-value)"
+            },
+            ".mbr-fallback-image.disabled": {
+              "display": "none"
+            },
+            ".mbr-fallback-image": {
+              "display": "block",
+              "background-size": "cover",
+              "background-position": "center center",
+              "width": "100%",
+              "height": "100%",
+              "position": "absolute",
+              "top": "0",
+              "& when (@bg-type = 'video')": {
+                "background-image": "url(@fallBackImage)"
+              }
+            },
+            ".card-wrapper": {
+              "background": "@wrapBgColor",
+              "@media (max-width: 767px)": {
+                "padding": "2rem 1.5rem"
+              },
+              "@media (min-width: 768px) and (max-width: 991px)": {
+                "padding": "2.25rem"
+              },
+              "@media (min-width: 992px)": {
+                "padding": "4rem"
+              }
+            },
+            ".mbr-text, .mbr-section-btn": {
+              "color": "#ffffff",
+              "text-align": "left"
+            },
+            ".card-title, .card-box": {
+              "text-align": "left",
+              "color": "#d63434"
+            }
+          },
+          "_name": "article07",
+          "_sourceTheme": "startm5",
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"article07\" group=\"Article\" data-bg-video=\"{{bg.type == 'video' && bg.value.url}}\" mbr-class=\"{\n    'mbr-fullscreen': fullScreen,\n    'mbr-parallax-background': bg.parallax}\">\n  <mbr-parameters>\n    <header>Size</header>\n    <input type=\"checkbox\" title=\"Full Screen\" name=\"fullScreen\">\n    <input type=\"checkbox\" title=\"Full Width\" name=\"fullWidth\" checked>\n    <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"10\" step=\"1\" value=\"0\">\n    <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"10\" step=\"1\" value=\"0\">\n    <input type=\"range\" inline title=\"Content Width\" name=\"contentWidth\" min=\"8\" max=\"12\" step=\"1\" value=\"12\">\n    <header>Show/Hide</header>\n    <input type=\"checkbox\" title=\"Title\" name=\"showTitle\" checked>\n    <input type=\"checkbox\" title=\"Subtitle\" name=\"showSubtitle\" checked>\n    <input type=\"checkbox\" title=\"Text\" name=\"showText\" checked>\n    <input type=\"checkbox\" title=\"Buttons\" name=\"showButtons\">\n    <input type=\"color\" title=\"Wrap Bg\" name=\"wrapBgColor\" value=\"#111113\">\n    <header>Background</header>\n    <fieldset type=\"background\" name=\"bg\" parallax>\n      <input type=\"image\" title=\"Image\" value=\"@PROJECT_PATH@/assets/images/background1.jpg\" parallax>\n      <input type=\"color\" title=\"Color\" value=\"#111113\" selected>\n      <input type=\"video\" title=\"Video\" value=\"https://vimeo.com/428046504\">\n    </fieldset>\n    <header condition=\"bg.type === 'video'\">Fallback Image</header>\n    <input type=\"image\" title=\"Fallback Image\" value=\"@PROJECT_PATH@/assets/images/background1.jpg\" name=\"fallBackImage\" condition=\"bg.type === 'video'\">\n    <input type=\"checkbox\" title=\"Overlay\" name=\"overlay\" condition=\"bg.type !== 'color'\" checked>\n    <input type=\"color\" title=\"Overlay Color\" name=\"overlayColor\" value=\"#ffffff\" condition=\"overlay && bg.type !== 'color'\">\n    <input type=\"range\" inline title=\"Opacity\" name=\"overlayOpacity\" min=\"0\" max=\"1\" step=\"0.1\" value=\"0.3\" condition=\"overlay && bg.type !== 'color'\">\n  </mbr-parameters>\n\n  <div class=\"mbr-fallback-image disabled\" mbr-if=\"bg.type == 'video'\"></div>\n  <div class=\"mbr-overlay\" mbr-if=\"overlay && bg.type!== 'color'\" mbr-style=\"{'opacity': overlayOpacity, 'background-color': overlayColor}\"></div>\n  <div mbr-class=\"{'container': !fullWidth, 'container-fluid': fullWidth}\">\n    <div class=\"row justify-content-center\">\n      <div class=\"card col-md-12 col-lg-{{contentWidth}}\">\n        <div class=\"card-wrapper\">\n          <h3 class=\"card-title mbr-fonts-style mbr-white mt-3 mb-4\" mbr-theme-style=\"display-2\" mbr-if=\"showTitle\" data-app-selector=\".card-title, .card-box\"><b>Phar GG: Revolutionizing Healthcare Communication</b></h3>\n          <div class=\"row card-box align-left\">\n            <div class=\"item features-without-image col-12\">\n              <div class=\"item-wrapper\">\n                <h4 class=\"mbr-section-subtitle mbr-fonts-style mb-3\" mbr-if=\"showSubtitle\" data-app-selector=\".mbr-section-subtitle\" mbr-theme-style=\"display-5\">\n                  <b>Introduction</b>\n                </h4>\n                <p class=\"mbr-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-if=\"showText\" data-app-selector=\".mbr-text, .mbr-section-btn\"><p><a href=\"https://phar-gg.github.io/\" class=\"text-primary\"></a>In the rapidly evolving world of healthcare, effective communication is vital for improving patient outcomes, streamlining operations, and facilitating collaboration between healthcare professionals. Phar GG emerges as a groundbreaking platform designed to enhance communication within the pharmaceutical and healthcare industries. By leveraging innovative technology, <a href=\"https://phar-gg.github.io/\" class=\"text-primary\"><b>Phar GG</b></a> aims to bridge communication gaps, empower stakeholders, and ultimately improve the quality of care. This article explores Phar GG’s features, benefits, challenges, and its transformative impact on the healthcare landscape.<br></p></p>\n              </div>\n            </div>\n            <div class=\"item features-without-image col-12\">\n              <div class=\"item-wrapper\">\n                <h4 class=\"mbr-section-subtitle mbr-fonts-style mb-3\" mbr-if=\"showSubtitle\" data-app-selector=\".mbr-section-subtitle\" mbr-theme-style=\"display-5\"><b>What is Phar GG?</b></h4>\n                <p class=\"mbr-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-if=\"showText\" data-app-selector=\".mbr-text, .mbr-section-btn\"><b>Overview</b><br>Phar GG is a cloud-based communication platform tailored specifically for the healthcare sector, particularly focusing on pharmaceutical companies, healthcare providers, and patients. Its primary objective is to enhance communication through integrated tools that enable seamless collaboration, information sharing, and real-time updates. By harnessing the power of technology, Phar GG seeks to address common challenges in healthcare communication.<br><br><b>Core Vision and Mission</b><br>The vision of <a href=\"https://www.phar.gg/trade\" class=\"text-primary\"><b>Phar GG</b></a> is to create a connected healthcare ecosystem where information flows freely, reducing barriers to communication. The mission is to empower healthcare professionals and patients by providing them with the tools they need to engage effectively. Phar GG envisions a future where improved communication leads to better healthcare outcomes for patients and enhanced operational efficiency for organizations.</p>\n              </div>\n            </div>\n            <div class=\"item features-without-image col-12\">\n              <div class=\"item-wrapper\">\n                <h4 class=\"mbr-section-subtitle mbr-fonts-style mb-3\" mbr-if=\"showSubtitle\" data-app-selector=\".mbr-section-subtitle\" mbr-theme-style=\"display-5\"><b>Key Features of Phar GG</b></h4>\n                <p class=\"mbr-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-if=\"showText\" data-app-selector=\".mbr-text, .mbr-section-btn\">1. Secure Messaging and Collaboration<br>Phar GG offers a secure messaging system that allows healthcare professionals to communicate in real-time. This feature ensures that sensitive patient information remains confidential while enabling timely collaboration among team members.<br><br>2. Integrated Health Records<br>The platform provides the ability to integrate electronic health records (EHR) within its messaging system. This integration allows healthcare providers to access patient data swiftly, improving decision-making and enhancing care coordination.<br><br>3. Analytics and Reporting Tools<br>Phar GG includes robust analytics tools that enable organizations to track communication patterns, patient engagement, and operational efficiency. These insights help stakeholders identify areas for improvement and optimize their communication strategies.<br><br>4. Patient Engagement Features<br>The platform offers patient portals that allow patients to access their health information, communicate with their healthcare providers, and receive personalized health education. This empowerment fosters better patient engagement and compliance.<br><br>5. Multilingual Support<br>Recognizing the diverse population within healthcare, Phar GG provides multilingual support, ensuring that language barriers do not hinder effective communication between patients and healthcare providers.<br><br>6. Compliance and Security<br>Phar GG is designed with compliance in mind, adhering to regulations such as HIPAA (Health Insurance Portability and Accountability Act) to protect patient data. Robust security measures, such as encryption and secure access, safeguard sensitive information.<br><br>7. Customizable Solutions<br>Different organizations have unique communication needs. Phar GG allows for customization, enabling stakeholders to tailor the platform's features to fit their specific requirements, whether for hospitals, pharmacies, or pharmaceutical companies.<br></p>\n              </div>\n            </div>\n            <div class=\"item features-without-image col-12\">\n              <div class=\"item-wrapper\">\n                <h4 class=\"mbr-section-subtitle mbr-fonts-style mb-3\" mbr-if=\"showSubtitle\" data-app-selector=\".mbr-section-subtitle\" mbr-theme-style=\"display-5\"><b>Benefits of Using Phar GG</b></h4>\n                <p class=\"mbr-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-if=\"showText\" data-app-selector=\".mbr-text, .mbr-section-btn\">1. Improved Patient Outcomes<br>By facilitating effective communication between healthcare providers and patients, Phar GG contributes to better patient outcomes. Timely sharing of information and collaboration can lead to quicker decision-making and enhanced care delivery.<br><br>2. Enhanced Operational Efficiency<br>Phar GG streamlines communication processes, reducing delays and misunderstandings. This efficiency can lead to better resource allocation, decreased administrative burdens, and optimized workflows within healthcare organizations.<br><br>3. Increased Patient Engagement<br>With features that empower patients to access their health information and directly engage with their providers, Phar GG fosters a sense of ownership and accountability in patients regarding their health.<br><br>4. Data-Driven Insights<br>The analytics and reporting tools provided by Phar GG equip organizations with valuable data to inform their strategies. By tracking communication metrics and patient engagement, healthcare stakeholders can make informed decisions.<br><br>5. Facilitated Collaboration<br>Phar GG enhances interdisciplinary collaboration among healthcare professionals. By providing a platform where they can share information, discuss cases, and collaborate on treatment plans, the platform improves care coordination.<br><br>6. Accessibility<br>The cloud-based nature of Phar GG allows users to access the platform from anywhere, as long as there is internet connectivity. This accessibility ensures that healthcare providers can stay connected even while on the go.<br></p>\n              </div>\n            </div><div class=\"item features-without-image col-12\">\n              <div class=\"item-wrapper\">\n                <h4 class=\"mbr-section-subtitle mbr-fonts-style mb-3\" mbr-if=\"showSubtitle\" data-app-selector=\".mbr-section-subtitle\" mbr-theme-style=\"display-5\"><b>Practical Applications of Phar GG</b></h4>\n                <p class=\"mbr-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-if=\"showText\" data-app-selector=\".mbr-text, .mbr-section-btn\">1. Pharmaceutical Companies<br>Phar GG enables pharmaceutical companies to enhance their communication with healthcare professionals. Through the platform, they can share research findings, clinical trial updates, and product information, ensuring that physicians are well-informed about new treatments.<br><br>2. Healthcare Providers<br>Hospitals and clinics can utilize Phar GG to streamline internal communication among staff members. The real-time messaging system fosters collaboration among doctors, nurses, and specialists, improving patient care and operational workflows.<br><br>3. Telehealth Services<br>With the rise of telehealth, Phar GG can play a pivotal role in facilitating virtual consultations. Healthcare providers can communicate with patients securely, discuss treatment options, and follow up on care plans, all within the platform.<br><br>4. Patient Education<br>Phar GG can serve as a valuable resource for patient education. Healthcare providers can use the platform to share educational materials, answer questions, and provide personalized resources, promoting patient understanding and compliance.<br><br>5. Public Health Initiatives<br>During public health emergencies, such as pandemics, Phar GG can be leveraged to disseminate crucial information to healthcare providers and patients swiftly. This real-time communication is essential for coordinating responses and educating the public.</p>\n              </div>\n            </div><div class=\"item features-without-image col-12\">\n              <div class=\"item-wrapper\">\n                <h4 class=\"mbr-section-subtitle mbr-fonts-style mb-3\" mbr-if=\"showSubtitle\" data-app-selector=\".mbr-section-subtitle\" mbr-theme-style=\"display-5\"><b>Challenges and Considerations</b></h4>\n                <p class=\"mbr-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-if=\"showText\" data-app-selector=\".mbr-text, .mbr-section-btn\">1. User Adoption<br>One of the significant challenges faced by any new technology is user adoption. Healthcare professionals may be resistant to change or hesitant to adopt a new platform. Ensuring effective training and demonstrating the value of Phar GG will be critical for successful implementation.<br><br>2. Data Security Concerns<br>While Phar GG prioritizes security, concerns around data breaches and patient privacy remain significant in healthcare. Continuous efforts to enhance security measures and maintain compliance with regulations are vital to building trust.<br><br>3. Integration with Existing Systems<br>Many healthcare organizations already have established systems in place. Integrating Phar GG with existing EHRs and communication tools can be complex and may require additional resources and investment.<br><br>4. Technological Literacy<br>Not all healthcare professionals are equally technologically literate. Tailoring the platform’s interface to accommodate users of varying tech-savviness will be essential for effective communication and engagement.<br><br>5. Ongoing Support and Maintenance<br>Ensuring the long-term success of Phar GG necessitates ongoing support and maintenance. Technical issues, user inquiries, and system updates must be addressed promptly to avoid disrupting communication workflows.<br></p>\n              </div>\n            </div><div class=\"item features-without-image col-12\">\n              <div class=\"item-wrapper\">\n                <h4 class=\"mbr-section-subtitle mbr-fonts-style mb-3\" mbr-if=\"showSubtitle\" data-app-selector=\".mbr-section-subtitle\" mbr-theme-style=\"display-5\"><b>The Future of Phar GG</b></h4>\n                <p class=\"mbr-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-if=\"showText\" data-app-selector=\".mbr-text, .mbr-section-btn\">1. Expansion of Features<br>As the healthcare landscape continues to evolve, Phar GG is likely to expand its features. Potential enhancements could include AI-driven analytics, improved patient personalization, and integrations with wearable health technologies.<br><br>2. Collaboration with Health Authorities<br>Phar GG may explore partnerships with health authorities to broaden its reach and impact. Collaborating with governmental and non-governmental organizations could enhance its public health initiatives and educational efforts.<br><br>3. Emphasis on Telemedicine<br>With telemedicine's growing importance, Phar GG could further enhance its telehealth capabilities. Features that support video consultations, remote monitoring, and virtual collaboration among specialists will be increasingly sought after.<br><br>4. Data Interoperability<br>The future may see Phar GG prioritizing data interoperability, allowing seamless communication and data sharing among different health systems and platforms. This connectivity can improve patient transfers, referrals, and holistic care delivery.<br><br>5. Focus on Mental Health Communication<br>Given the increasing recognition of mental health's importance, Phar GG could introduce specialized features to support mental health professionals and their communication needs, fostering better patient engagement in this domain.</p>\n              </div>\n            </div><div class=\"item features-without-image col-12\">\n              <div class=\"item-wrapper\">\n                <h4 class=\"mbr-section-subtitle mbr-fonts-style mb-3\" mbr-if=\"showSubtitle\" data-app-selector=\".mbr-section-subtitle\" mbr-theme-style=\"display-5\"><b>Conclusion</b></h4>\n                <p class=\"mbr-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-if=\"showText\" data-app-selector=\".mbr-text, .mbr-section-btn\">Phar GG is poised to revolutionize healthcare communication by providing a comprehensive platform that enhances collaboration, empowers patients, and streamlines operations. In an era where effective communication is crucial for improving patient outcomes and overall healthcare efficiency, Phar GG addresses common challenges faced by healthcare professionals and organizations.<br><br>While obstacles such as user adoption and data security concerns exist, the potential benefits of Phar GG herald a new era of healthcare communication. Its innovative features, focus on patient engagement, and commitment to security position it as a valuable asset in the quest for better healthcare delivery.<br><br>As the healthcare landscape continues to evolve, Phar GG stands as a beacon of hope, promoting collaborative efforts that lead to improved patient care and more efficient healthcare systems. By leveraging technology to enhance communication, Phar GG is helping to pave the way for a healthier and more connected future.<br></p>\n              </div>\n            </div>\n          </div>\n          <div mbr-buttons mbr-theme-style=\"display-7\" class=\"mbr-section-btn\" mbr-if=\"showButtons\" data-toolbar=\"-mbrBtnMove\">\n            <a class=\"btn btn-primary\" href=\"https://mobiri.se\" data-app-placeholder=\"Type Text\">Start Now</a>\n          </div>\n        </div>\n      </div>\n    </div>\n  </div>\n</section>",
+          "_anchor": "article07-1",
+          "_isUserblock": true,
+          "_cid": "v4oB3Z0DhA",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": false,
+          "_params": {}
+        }
+      ]
+    }
+  }
+}
